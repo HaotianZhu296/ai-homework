@@ -1,0 +1,66 @@
+$ python jobgpt.py analyze
+
+jobs: 18 in raw_jobs.json -> 18 new, 0 updated
+[1/18] 10573768 Software Engineer I                                  1.2s attempts=1 entry/onsite/Twitch Community Growth
+[2/18] 10583518 Principal Software Engineer                          1.0s attempts=1 senior/onsite/AWS Agentic AI
+[3/18] 10608848 Software Engineer I                                  0.9s attempts=1 entry/onsite/Twitch Community Growth
+[4/18] 10430582 Software Engineer, EC2 Nitro                         1.1s attempts=1 mid/onsite/EC2 Nitro Dataplane
+[5/18] 10599912 Software Engineer I, Commerce                        1.1s attempts=1 entry/onsite/Commerce Engineering
+[6/18] 10504767 Software Engineer, AppSTAR COMPASS                   1.1s attempts=1 mid/onsite/Amazon Security
+[7/18] 10561694 Data Scientist                                       1.1s attempts=1 mid/onsite/Audible Economics
+[8/18] 10596092 Sr Data Scientist                                    0.9s attempts=1 senior/onsite/Amazon Quick Data
+[9/18] 10591731 Data Scientist III                                   0.9s attempts=1 senior/onsite/Data Science
+[10/18] 10618302 Data Scientist III - AMZ10563850                     1.1s attempts=1 mid/onsite/Corporate Operations
+[11/18] 10609853 Data Scientist, Discovery & Recommendations          1.2s attempts=1 mid/onsite/Twitch Discovery & Recommendations
+[12/18] 10608032 Data Scientist II - AMZ10037942                      1.0s attempts=1 mid/onsite/Corporate Operations
+[13/18] 10536923 Sr. Product Manager                                  1.1s attempts=1 senior/onsite/AWS EC2
+[14/18] 10606978 Sr. Product Manager - Tech                           1.3s attempts=1 senior/onsite/AWS Infrastructure Services
+[15/18] 10576037 Product Manager - Tech, Neighbors                    1.4s attempts=1 mid/onsite/Ring Neighbors
+[16/18] 10575315 Product Manager III, Technical                       1.4s attempts=1 senior/onsite/Fulfillment by Amazon (FBA)
+[17/18] 10604976 Product Manager III - AMZ18714.6                     1.4s attempts=1 mid/onsite/AWS Product Management
+[18/18] 10501369 Senior Product Manager -Tech                         1.6s attempts=1 senior/onsite/AWS EC2
+LLM analysis: 18 ok, 0 failed, 0 needed a retry (of 18 tried)
+embeddings (hashing-1024): 18 jobs (re)embedded
+{
+  "jobs": 18,
+  "analyzed": 18,
+  "failed": 0,
+  "embedded": 18,
+  "levels": {
+    "mid": 8,
+    "senior": 7,
+    "entry": 3
+  },
+  "work_models": {
+    "onsite": 18
+  },
+  "departments": {
+    "Twitch Community Growth": 2,
+    "Corporate Operations": 2,
+    "AWS EC2": 2,
+    "AWS Agentic AI": 1,
+    "EC2 Nitro Dataplane": 1,
+    "Commerce Engineering": 1,
+    "Amazon Security": 1,
+    "Audible Economics": 1,
+    "Amazon Quick Data": 1,
+    "Data Science": 1,
+    "Twitch Discovery & Recommendations": 1,
+    "AWS Infrastructure Services": 1,
+    "Ring Neighbors": 1,
+    "Fulfillment by Amazon (FBA)": 1,
+    "AWS Product Management": 1
+  },
+  "top_skills": {
+    "Python": 7,
+    "SQL": 5,
+    "Machine learning": 5,
+    "R": 4,
+    "React": 3,
+    "Go": 3,
+    "AWS": 3,
+    "DynamoDB": 3,
+    "Lambda": 3,
+    "SQS": 3
+  }
+}

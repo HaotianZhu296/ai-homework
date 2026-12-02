@@ -1,0 +1,13 @@
+$ streamlit run app.py --server.port 8599 --server.headless true
+2026-12-02 14:51:42.224 Uvicorn server started on :::8599
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8599
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+  Stopping...

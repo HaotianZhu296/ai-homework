@@ -1,0 +1,47 @@
+Two LLM outputs as stored in the analyses table (model, attempts, and the five fields).
+
+job 10573768: Software Engineer I  (https://www.amazon.jobs/en/jobs/10573768/software-engineer-i)
+model=deepseek-chat attempts=1 error=None
+{
+  "level": "entry",
+  "department": "Twitch Community Growth",
+  "skills": [
+    "React",
+    "React Native",
+    "Web frontend",
+    "Mobile frontend",
+    "Go",
+    "Backend services",
+    "AWS",
+    "ECS",
+    "DynamoDB",
+    "Lambda",
+    "SQS",
+    "AI-driven engineering"
+  ],
+  "work_model": "onsite",
+  "summary": "Build consumer-facing features across Twitch's web and mobile surfaces, primarily with React and React Native, while also supporting backend services. Work with product managers, designers, and engineers to design, launch, and operate community growth features like Chat, Stream Together, and Discovery."
+}
+
+job 10609853: Data Scientist, Discovery & Recommendations  (https://www.amazon.jobs/en/jobs/10609853/data-scientist-discovery-recommendations)
+model=deepseek-chat attempts=1 error=None
+{
+  "level": "mid",
+  "department": "Twitch Discovery & Recommendations",
+  "skills": [
+    "Statistics",
+    "Causal inference",
+    "A/B testing",
+    "Recommender systems",
+    "Machine learning",
+    "SQL",
+    "Python",
+    "R",
+    "Multi-objective optimization",
+    "Survival analysis",
+    "Uplift modeling",
+    "Offline evaluation (NDCG)"
+  ],
+  "work_model": "onsite",
+  "summary": "Serves as the science partner for Twitch's discovery and recommendation systems, defining objective functions and success metrics for ranking across feeds, search and notifications. Designs and analyzes experiments and builds statistical/ML models to weigh short-term engagement against long-term retention and creator connections."
+}

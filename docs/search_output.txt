@@ -1,0 +1,92 @@
+$ python jobgpt.py search "python machine learning recommendations" --mode keyword
+query: 'python machine learning recommendations'  mode: keyword  embedder: hashing-2048
+ 1. [8.899] Data Scientist, Discovery & Recommendations  (USA, CA, SAN FRANCISCO)
+      mid | onsite | Twitch Discovery & Recommendations | skills: Statistics, Causal inference, A/B testing, Recommender systems, Machine learning, SQL
+      matched: python, machine, learning, recommendation
+      https://www.amazon.jobs/en/jobs/10609853/data-scientist-discovery-recommendations
+ 2. [4.960] Data Scientist III - AMZ10563850  (USA, NY, New York)
+      mid | onsite | Corporate Operations | skills: Statistical modeling, Machine learning, Large datasets, Python, Java, Data analysis
+      matched: python, machine, learning
+      https://www.amazon.jobs/en/jobs/10618302/data-scientist-iii-amz10563850
+ 3. [4.947] Data Scientist III  (USA, WA, Bellevue)
+      senior | onsite | Data Science | skills: Python, R, SQL, Machine learning, Statistics, Generative AI
+      matched: python, machine, learning
+      https://www.amazon.jobs/en/jobs/10591731/data-scientist-iii
+ 4. [4.925] Data Scientist II - AMZ10037942  (USA, WA, Seattle)
+      mid | onsite | Corporate Operations | skills: SQL, ETL, Redshift, Spark, Oracle, Python
+      matched: python, machine, learning
+      https://www.amazon.jobs/en/jobs/10608032/data-scientist-ii-amz10037942
+ 5. [4.448] Data Scientist  (USA, NJ, Newark)
+      mid | onsite | Audible Economics | skills: Python, SQL, Econometrics, Causal inference, Machine learning, Optimization
+      matched: python, machine, learning
+      https://www.amazon.jobs/en/jobs/10561694/data-scientist
+
+$ python jobgpt.py search "react frontend mobile" --mode keyword -k 3
+query: 'react frontend mobile'  mode: keyword  embedder: hashing-2048
+ 1. [12.223] Software Engineer I  (USA, CA, San Francisco)
+      entry | onsite | Twitch Community Growth | skills: React, React Native, Web frontend, Mobile frontend, Go, Backend services
+      matched: react, frontend, mobile
+      https://www.amazon.jobs/en/jobs/10573768/software-engineer-i
+ 2. [6.366] Software Engineer I  (USA, CA, SAN FRANCISCO)
+      entry | onsite | Twitch Community Growth | skills: Go, React, TypeScript, Kotlin, Swift, Objective-C
+      matched: react, mobile
+      https://www.amazon.jobs/en/jobs/10608848/software-engineer-i
+ 3. [6.149] Software Engineer I, Commerce  (USA, WA, Seattle; USA, CA, SAN FRANCISCO)
+      entry | onsite | Commerce Engineering | skills: Go, React, Kotlin, Swift, Objective-C, TypeScript
+      matched: react, mobile
+      https://www.amazon.jobs/en/jobs/10599912/software-engineer-i-commerce
+
+$ python jobgpt.py search "product roadmap for cloud infrastructure" --mode keyword --level senior -k 3
+query: 'product roadmap for cloud infrastructure'  mode: keyword  embedder: hashing-2048
+ 1. [3.842] Sr. Product Manager  (USA, WA, Seattle)
+      senior | onsite | AWS EC2 | skills: Cloud computing, AI/ML infrastructure, Product roadmaps, Pricing strategy, Go-to-market strategy, Business requirements documents
+      matched: product, roadmap, cloud, infrastructure
+      https://www.amazon.jobs/en/jobs/10536923/sr-product-manager
+ 2. [3.348] Sr. Product Manager - Tech  (USA, TX, Austin; USA, WA, Seattle; USA, VA, Herndon)
+      senior | onsite | AWS Infrastructure Services | skills: HVDC power conversion, Solid-State Transformer, Electrical engineering, Thermal management, Grid-code compliance, Product roadmap
+      matched: product, roadmap, cloud, infrastructure
+      https://www.amazon.jobs/en/jobs/10606978/sr-product-manager-tech
+ 3. [3.148] Senior Product Manager -Tech  (USA, CA, SANTA CLARA; USA, WA, Seattle)
+      senior | onsite | AWS EC2 | skills: Technical product management, Cloud computing, EC2, Compute platforms, Storage, Networking
+      matched: product, roadmap, cloud, infrastructure
+      https://www.amazon.jobs/en/jobs/10501369/senior-product-manager-tech
+
+$ python jobgpt.py search "I build recommendation models and run A/B experiments" --mode semantic -k 3
+query: 'I build recommendation models and run A/B experiments'  mode: semantic  embedder: hashing-2048
+ 1. [0.072] Data Scientist, Discovery & Recommendations  (USA, CA, SAN FRANCISCO)
+      mid | onsite | Twitch Discovery & Recommendations | skills: Statistics, Causal inference, A/B testing, Recommender systems, Machine learning, SQL
+      https://www.amazon.jobs/en/jobs/10609853/data-scientist-discovery-recommendations
+ 2. [0.053] Data Scientist  (USA, NJ, Newark)
+      mid | onsite | Audible Economics | skills: Python, SQL, Econometrics, Causal inference, Machine learning, Optimization
+      https://www.amazon.jobs/en/jobs/10561694/data-scientist
+ 3. [0.043] Product Manager III - AMZ18714.6  (USA, VA, Arlington)
+      mid | onsite | AWS Product Management | skills: Product roadmaps, Requirements and user stories, Product specifications, Prioritization and trade-offs, Business analytics, Big Data
+      https://www.amazon.jobs/en/jobs/10604976/product-manager-iii-amz18714-6
+
+$ python jobgpt.py search "econometrics and causal inference" --mode semantic -k 3
+query: 'econometrics and causal inference'  mode: semantic  embedder: hashing-2048
+ 1. [0.132] Data Scientist, Discovery & Recommendations  (USA, CA, SAN FRANCISCO)
+      mid | onsite | Twitch Discovery & Recommendations | skills: Statistics, Causal inference, A/B testing, Recommender systems, Machine learning, SQL
+      https://www.amazon.jobs/en/jobs/10609853/data-scientist-discovery-recommendations
+ 2. [0.095] Data Scientist  (USA, NJ, Newark)
+      mid | onsite | Audible Economics | skills: Python, SQL, Econometrics, Causal inference, Machine learning, Optimization
+      https://www.amazon.jobs/en/jobs/10561694/data-scientist
+ 3. [0.010] Principal Software Engineer  (USA, WA, Seattle; USA, CA, Santa Clara; USA, NY, New York)
+      senior | onsite | AWS Agentic AI | skills: Distributed systems, Software architecture, Scalable systems, Fault tolerance, Serverless, Machine learning systems
+      https://www.amazon.jobs/en/jobs/10583518/principal-software-engineer
+
+$ python jobgpt.py search "distributed systems backend engineer AWS" --mode hybrid -k 3
+query: 'distributed systems backend engineer AWS'  mode: hybrid  embedder: hashing-2048
+ 1. [0.833] Software Engineer, AppSTAR COMPASS  (USA, TX, Austin)
+      mid | onsite | Amazon Security | skills: Java, C++, C#, Distributed systems, Multi-threaded systems, Design patterns
+      matched: distributed, system, engineer
+      https://www.amazon.jobs/en/jobs/10504767/software-engineer-appstar-compass
+ 2. [0.830] Principal Software Engineer  (USA, WA, Seattle; USA, CA, Santa Clara; USA, NY, New York)
+      senior | onsite | AWS Agentic AI | skills: Distributed systems, Software architecture, Scalable systems, Fault tolerance, Serverless, Machine learning systems
+      matched: distributed, system, engineer, aws
+      https://www.amazon.jobs/en/jobs/10583518/principal-software-engineer
+ 3. [0.821] Software Engineer I  (USA, CA, San Francisco)
+      entry | onsite | Twitch Community Growth | skills: React, React Native, Web frontend, Mobile frontend, Go, Backend services
+      matched: system, backend, engineer, aws
+      https://www.amazon.jobs/en/jobs/10573768/software-engineer-i
+

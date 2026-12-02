@@ -1,0 +1,24 @@
+$ python jobgpt.py crawl --query "software engineer" --query "data scientist" --query "product manager" --limit 18
+
+query 'software engineer': 6 job links
+query 'data scientist': 6 job links
+query 'product manager': 6 job links
+[1/18] 10573768 Software Engineer I
+[2/18] 10583518 Principal Software Engineer
+[3/18] 10608848 Software Engineer I
+[4/18] 10430582 Software Engineer, EC2 Nitro
+[5/18] 10599912 Software Engineer I, Commerce
+[6/18] 10504767 Software Engineer, AppSTAR COMPASS
+[7/18] 10561694 Data Scientist
+[8/18] 10596092 Sr Data Scientist
+[9/18] 10591731 Data Scientist III
+[10/18] 10618302 Data Scientist III - AMZ10563850
+[11/18] 10609853 Data Scientist, Discovery & Recommendations
+[12/18] 10608032 Data Scientist II - AMZ10037942
+[13/18] 10536923 Sr. Product Manager
+[14/18] 10606978 Sr. Product Manager - Tech
+[15/18] 10576037 Product Manager - Tech, Neighbors
+[16/18] 10575315 Product Manager III, Technical
+[17/18] 10604976 Product Manager III - AMZ18714.6
+[18/18] 10501369 Senior Product Manager -Tech
+crawled 18 jobs; data/raw_jobs.json now holds 18
