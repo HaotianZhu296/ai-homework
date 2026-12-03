@@ -1,4 +1,4 @@
-# HW MCP: Insurance Contract QA Agent with an MCP Server
+# HW2-1: Insurance Contract QA Agent with an MCP Server
 
 A user asks "How much will I get paid if my watch is stolen?". The agent finds the relevant clauses in an insurance contract and answers from them, citing clause numbers. The two tools the assignment asks for, `InsuranceQA` and `SearchInsuranceContract`, run in an MCP server (official `mcp` Python SDK, FastMCP, stdio transport). Claude Desktop, or any other MCP client, is the UI.
 
@@ -46,8 +46,8 @@ The LLM is optional. `.env` takes `LLM_API_KEY`, `LLM_BASE_URL` and `LLM_MODEL`;
    {
      "mcpServers": {
        "insurance": {
-         "command": "/ABSOLUTE/PATH/TO/hw-mcp/.venv/bin/python",
-         "args": ["/ABSOLUTE/PATH/TO/hw-mcp/server.py"]
+         "command": "/ABSOLUTE/PATH/TO/hw2-1/.venv/bin/python",
+         "args": ["/ABSOLUTE/PATH/TO/hw2-1/server.py"]
        }
      }
    }
