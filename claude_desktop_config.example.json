@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "numtools": {
+      "command": "/ABSOLUTE/PATH/TO/hw-skill/.venv/bin/python",
+      "args": ["/ABSOLUTE/PATH/TO/hw-skill/server.py"]
+    }
+  }
+}
