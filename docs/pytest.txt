@@ -1,7 +1,7 @@
 ============================= test session starts ==============================
 platform darwin -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0 -- .venv/bin/python
 cachedir: .pytest_cache
-rootdir: hw-skill
+rootdir: hw2-2
 configfile: pytest.ini
 testpaths: tests
 plugins: anyio-4.16.0

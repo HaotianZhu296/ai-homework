@@ -1,4 +1,4 @@
-# HW Skill: a SKILL.md + MCP tools agent
+# HW2-2: a SKILL.md + MCP tools agent
 
 An agent whose behavior comes from a skill file, [`skills/num-tools/SKILL.md`](skills/num-tools/SKILL.md), and whose only tools are two MCP tools: `SquareNumber` and `NumToWords`. Python code passes the skill and the tools to Claude, runs the tool calls, and checks every answer against a plain Python reference.
 
