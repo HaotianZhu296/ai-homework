@@ -1,4 +1,4 @@
-# HW2-2: a SKILL.md + MCP tools agent
+{
   "mcpServers": {
     "numtools": {
       "command": "/ABSOLUTE/PATH/TO/hw2-2/.venv/bin/python",
