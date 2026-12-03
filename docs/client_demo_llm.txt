@@ -1,0 +1,154 @@
+Connected to MCP server: insurance (protocol 2025-11-25)
+
+Tools (2):
+- SearchInsuranceContract(query: string, top_k: integer = 5): Search the insurance contract and return the clauses that best match the query.
+- InsuranceQA(question: string): Answer a question about the insurance contract, citing the clauses used.
+
+==============================================================================
+call_tool SearchInsuranceContract(query="watch stolen", top_k=3)
+
+Top 3 contract clauses for "watch stolen":
+
+[1] §9.7 Illustration of How a Watch Theft Is Paid  (Section 9 — Valuation and Loss Settlement; score 6.126)
+This illustration is part of the policy and is given to explain clauses 4.3, 5.3, 6.3 and 9.2. It uses the facts of your policy.
+
+1. Scheduled watch (Item 1). Your scheduled wristwatch is stolen from a hotel room while you are travelling and you report it to the police within 72 hours. We pay the agreed value of $6,500. No deductible applies and no depreciation is taken. The $1,500 special limit does not apply.
+2. Unscheduled watch, not yet replaced. An unscheduled watch you bought new four years ago is stolen in a burglary of your apartment. A new watch of like kind and quality costs $2,600 today. Depreciation is 4 years at 5% = 20%, so the actual cash value is $2,080. Subtracting the $500 …
+
+[2] §4.3 Jewelry, Watches and Furs  (Section 4 — Special Limits of Liability; score 5.92)
+$1,500 in total for loss by theft of jewelry, watches, furs, precious and semi-precious stones. This limit applies to all unscheduled jewelry, watches and furs stolen in one occurrence combined. For loss to these items by any other covered peril, such as fire, the full Coverage A limit applies.
+
+Unscheduled jewelry and watches are not covered for mysterious disappearance or for being lost or dropped. To insure a watch or piece of jewelry for its full value, for loss away from home, and for mysterious disappearance, it must be scheduled under Section 5.
+
+[3] §7.2 Theft From a Vehicle  (Section 7 — Theft, Loss and Damage Conditions; score 5.0)
+Theft of property from an unattended motor vehicle, trailer or watercraft is covered only if all of its doors, windows and compartments were locked and there are visible marks of forced entry. Theft from a vehicle remains subject to the special limits in Section 4, including the $1,500 limit for jewelry and watches.
+
+==============================================================================
+call_tool InsuranceQA(question='How much will I get paid if my watch is stolen?')
+
+Answer:
+It depends on which watch and how it was stolen:
+
+**Scheduled watch (Item 1, §1.5):** We pay the agreed value of $6,500. No deductible and no depreciation apply, and the $1,500 special limit does not apply [§9.7(1); §1.4].
+
+**Unscheduled watch, theft, not yet replaced:** Actual cash value minus $500 deductible, then capped at the $1,500 theft limit [§9.7(2); §4.3; §6.3]. Example: $2,600 replacement cost − 20% depreciation = $2,080; $2,080 − $500 = $1,580; capped at **$1,500**.
+
+**Unscheduled watch, lower value, replaced with receipt:** Replacement cost − $500 deductible [§9.7(3)]. Example: $900 − $500 = **$400**.
+
+**Unscheduled watch, lost or mysterious disappearance:** Nothing is paid [§7.4; §9.7(4)].
+
+**Theft from an unattended vehicle:** Covered only if locked with visible marks of forced entry, and still subject to the $1,500 limit [§7.2].
+
+Citations:
+- §9.7 Illustration of How a Watch Theft Is Paid (Section 9 — Valuation and Loss Settlement)
+- §4.3 Jewelry, Watches and Furs (Section 4 — Special Limits of Liability)
+- §7.2 Theft From a Vehicle (Section 7 — Theft, Loss and Damage Conditions)
+- §7.4 Mysterious Disappearance and Lost Property (Section 7 — Theft, Loss and Damage Conditions)
+- §1.4 Deductibles (Section 1 — Declarations)
+- §1.5 Scheduled Personal Property (Section 1 — Declarations)
+- §6.3 Order of Application (Section 6 — Deductibles)
+
+Mode: llm (deepseek-chat)
+[3.1s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='What is my deductible for a theft claim?')
+
+Answer:
+Your deductible for a theft claim depends on the property:
+
+- **Scheduled Personal Property** (items listed in §1.5, e.g., the watch and ring): **$0** — no deductible [§1.4].
+- **Unscheduled Coverage A property**: **$500 per occurrence** [§1.4]. Only one deductible applies per occurrence, even if several items are stolen [§6.2]. It is subtracted from the total loss for the occurrence before special limits are applied [§6.3].
+- **Coverages B, C and D**: **$0** [§1.4].
+
+At renewal you could choose a $250 or $1,000 deductible instead, but a change takes effect only at the start of a new policy period [§6.4].
+
+Note: for theft, you must report the loss to police within 72 hours and give us the report number, or the claim will not be paid unless you show you could not reasonably have reported it [§7.5].
+
+Citations:
+- §6.2 One Deductible per Occurrence (Section 6 — Deductibles)
+- §1.4 Deductibles (Section 1 — Declarations)
+- §7.5 Police Report Requirement (Section 7 — Theft, Loss and Damage Conditions)
+- §6.4 Optional Deductibles (Section 6 — Deductibles)
+- §1.5 Scheduled Personal Property (Section 1 — Declarations)
+- §6.3 Order of Application (Section 6 — Deductibles)
+
+Mode: llm (deepseek-chat)
+[1.9s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='Is my engagement ring covered if I lose it?')
+
+Answer:
+Yes — if the engagement ring is **Scheduled Item 2** under §1.5 (platinum ring, 1.1-carat diamond, agreed value $4,200), it is covered for loss, including mysterious disappearance, because §7.4's exclusion applies only to unscheduled items. No deductible applies [§5.4, §1.4], so a total loss would pay up to $4,200.
+
+If the ring is **not scheduled**, it is not covered for being lost or for mysterious disappearance [§4.3, §7.4]. Theft of unscheduled jewelry would be subject to the $1,500 special limit and the $500 deductible [§4.3, §6.3].
+
+Citations:
+- §7.4 Mysterious Disappearance and Lost Property (Section 7 — Theft, Loss and Damage Conditions)
+- §1.5 Scheduled Personal Property (Section 1 — Declarations)
+- §4.3 Jewelry, Watches and Furs (Section 4 — Special Limits of Liability)
+- §5.4 No Deductible for Scheduled Items (Section 5 — Scheduled Personal Property Endorsement (HM-SP 12))
+- §1.4 Deductibles (Section 1 — Declarations)
+- §6.3 Order of Application (Section 6 — Deductibles)
+
+Mode: llm (deepseek-chat)
+[1.8s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='How long do I have to report a theft to the police?')
+
+Answer:
+You must report a theft to the police within 72 hours after you discover it [§7.5]. If the theft happened outside the United States, you report it to the local authority where it happened instead [§7.5]. You must also give us the police report number [§7.5]. If you cannot reasonably have made the report, we may still pay the claim [§7.5].
+
+Citations:
+- §7.5 Police Report Requirement (Section 7 — Theft, Loss and Damage Conditions)
+
+Mode: llm (deepseek-chat)
+[1.0s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='My laptop was stolen from my locked car. Is it covered?')
+
+Answer:
+**Likely yes, subject to conditions and limits.**
+
+Theft from an unattended vehicle is covered only if all doors, windows and compartments were locked **and** there are visible marks of forced entry [§7.2]. You say the car was locked; coverage depends on whether forced-entry marks exist.
+
+If covered, the laptop is portable electronic equipment in a motor vehicle, so the special limit is **$1,500** [§4.5(1)] — but only if it can run on the vehicle's power and on other sources. The $500 deductible applies [§1.4], and the special limit is part of, not in addition to, the $40,000 Coverage A limit [§1.3].
+
+If the laptop is scheduled under HM-SP 12, the $0 deductible applies [§1.4]; the clauses do not list a laptop as scheduled [§1.5].
+
+Citations:
+- §7.2 Theft From a Vehicle (Section 7 — Theft, Loss and Damage Conditions)
+- §4.5 Electronics, Bicycles and Watercraft (Section 4 — Special Limits of Liability)
+- §1.3 Coverages and Limits of Liability (Section 1 — Declarations)
+- §1.4 Deductibles (Section 1 — Declarations)
+- §1.5 Scheduled Personal Property (Section 1 — Declarations)
+
+Mode: llm (deepseek-chat)
+[2.8s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='Does the policy cover flood damage?')
+
+Answer:
+No. Flood is excluded: "Flood, surface water, waves, tidal water, storm surge, or overflow of a body of water, whether driven by wind or not, and water that backs up through sewers or drains or seeps through foundations, walls or floors" [§8.1]. The contract does not say otherwise.
+
+Citations:
+- §8.1 Flood and Surface Water (Section 8 — Exclusions)
+
+Mode: llm (deepseek-chat)
+[0.9s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question="Will you pay my dog's vet bills?")
+
+Answer:
+The contract does not say.
+
+Citations:
+(none cited; clauses searched: §11.1, §10.2, §13.2, §13.3, §9.6, §6.1, §1.3, §1.4, §1.5, §6.3)
+
+Mode: llm (deepseek-chat)
+[0.8s, isError=False]

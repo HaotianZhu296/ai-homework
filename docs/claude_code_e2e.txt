@@ -1,0 +1,53 @@
+End-to-end run: Claude Code (claude -p, model haiku) as the MCP client of server.py.
+Run on 2026-12-02. InsuranceQA used its LLM mode (deepseek-chat, from .env).
+Replies 2 and 3 are in Chinese because the global Claude Code instructions on this machine ask for Chinese replies;
+the questions and the MCP calls are the same either way.
+
+mcp_config.json (absolute paths shortened to <PROJECT_DIR>):
+{"mcpServers": {"insurance": {"command": "<PROJECT_DIR>/.venv/bin/python", "args": ["<PROJECT_DIR>/server.py"]}}}
+
+================================================================
+$ claude -p "How much will I get paid if my watch is stolen?" --model haiku --max-turns 6 --mcp-config mcp_config.json --strict-mcp-config --allowedTools "mcp__insurance__InsuranceQA,mcp__insurance__SearchInsuranceContract" --output-format text
+
+It depends on whether the watch is scheduled on your policy (Harbor Mutual, HMR-2026-0417735):
+
+- **Scheduled watch (listed as Item 1):** You're paid the agreed value of $6,500. No deductible, no depreciation, and the $1,500 theft limit doesn't apply (§9.7(1)).
+- **Unscheduled watch, stolen and not yet replaced:** Actual cash value minus the $500 deductible, capped at the $1,500 theft limit (§9.7(2), §4.3). Their example: a $2,600 replacement cost less 20% depreciation is $2,080, minus $500 is $1,580, capped at $1,500.
+- **Unscheduled watch, replaced with a receipt:** Replacement cost minus $500. Their example: $900 − $500 = $400 (§9.7(3)).
+- **Unscheduled watch that is lost or disappears mysteriously:** Nothing is paid (§4.3, §7.4).
+- **Stolen from an unattended vehicle:** Covered only if all doors, windows and compartments were locked and there are visible marks of forced entry. The $1,500 limit still applies (§7.2).
+
+The $1,500 limit covers all unscheduled jewelry and watches stolen in one incident combined (§4.3). If you own a watch worth more than that, scheduling it is the only way to get its full value.
+
+The answer came from the policy's tool, which writes it from the clauses. I checked the key clauses (§4.3, §7.2, §9.7) against the contract text directly. I haven't checked your declarations page, so confirm whether your watch is actually scheduled there.
+
+[exit 0, 10s]
+
+================================================================
+$ claude -p "Is my engagement ring covered if I lose it, and is there a deductible?" --model haiku --max-turns 6 --mcp-config mcp_config.json --strict-mcp-config --allowedTools "mcp__insurance__InsuranceQA,mcp__insurance__SearchInsuranceContract" --output-format text
+
+**简短回答：很可能有保障，而且没有免赔额。**
+
+合同的保费明细（§1.6）列出了 **Scheduled Item 2, engagement ring**，保额 $4,200。也就是说，戒指应当是已登记的单独物品（scheduled item）。
+
+- **已登记的戒指（当前情况）：** 丢失可赔，包括离奇失踪（mysterious disappearance），依据 §4.3、§7.4。**没有免赔额**（§5.4、§1.4）。
+- **未登记的珠宝：** 丢失或离奇失踪不赔（§4.3、§7.4）。被盗的话，所有未登记珠宝、手表、皮草合计最多赔 **$1,500**（每次事故），并扣 **$500 免赔额**（§4.3、§6.1）。
+
+**需要注意：** 合同的 Declarations 里有 Item 2 的记录，但我没有读到 §1.5 的正文，无法完全确认登记条款的细节。如果你要理赔，建议再看一下保单的 §1.5 和 HM-SP 12 附加条款，或直接问保险公司确认这枚戒指已登记、保额为 $4,200。
+
+依据条款：§1.4、§1.5、§1.6、§4.3、§5.4、§6.1、§6.3、§7.4。
+
+[exit 0, 11s]
+
+================================================================
+$ claude -p "Does the policy cover flood damage to my furniture?" --model haiku --max-turns 6 --mcp-config mcp_config.json --strict-mcp-config --allowedTools "mcp__insurance__InsuranceQA,mcp__insurance__SearchInsuranceContract" --output-format text
+
+**简短结论：不covered。** 保单的洪水条款把洪水造成的家具损失排除在外了。
+
+- **§8.1 洪水和地表水（排除条款）**：洪水、地表水、海浪、潮水、风暴潮或水体漫溢造成的损失，都不在保障范围内。雨水、下水道或排水管倒灌，以及从地基、墙壁或地板渗入的水，也一样不保。
+- **§3.1 财产范围（Coverage A）**：家具本身属于承保的个人财产，所以问题出在洪水这个起因被排除，不是家具不在保障之内。
+
+另外，我只查了这一份合同，搜索也没有找到洪水相关的例外或附加条款（合同文本中没有提到这类内容）。如果你有单独的洪水险附加条款或其他保单文件，可以告诉我，我再查一下。
+
+[exit 0, 10s]
+

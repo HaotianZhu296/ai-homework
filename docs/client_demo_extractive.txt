@@ -1,0 +1,230 @@
+Connected to MCP server: insurance (protocol 2025-11-25)
+
+Tools (2):
+- SearchInsuranceContract(query: string, top_k: integer = 5): Search the insurance contract and return the clauses that best match the query.
+- InsuranceQA(question: string): Answer a question about the insurance contract, citing the clauses used.
+
+==============================================================================
+call_tool SearchInsuranceContract(query="watch stolen", top_k=3)
+
+Top 3 contract clauses for "watch stolen":
+
+[1] §9.7 Illustration of How a Watch Theft Is Paid  (Section 9 — Valuation and Loss Settlement; score 6.126)
+This illustration is part of the policy and is given to explain clauses 4.3, 5.3, 6.3 and 9.2. It uses the facts of your policy.
+
+1. Scheduled watch (Item 1). Your scheduled wristwatch is stolen from a hotel room while you are travelling and you report it to the police within 72 hours. We pay the agreed value of $6,500. No deductible applies and no depreciation is taken. The $1,500 special limit does not apply.
+2. Unscheduled watch, not yet replaced. An unscheduled watch you bought new four years ago is stolen in a burglary of your apartment. A new watch of like kind and quality costs $2,600 today. Depreciation is 4 years at 5% = 20%, so the actual cash value is $2,080. Subtracting the $500 …
+
+[2] §4.3 Jewelry, Watches and Furs  (Section 4 — Special Limits of Liability; score 5.92)
+$1,500 in total for loss by theft of jewelry, watches, furs, precious and semi-precious stones. This limit applies to all unscheduled jewelry, watches and furs stolen in one occurrence combined. For loss to these items by any other covered peril, such as fire, the full Coverage A limit applies.
+
+Unscheduled jewelry and watches are not covered for mysterious disappearance or for being lost or dropped. To insure a watch or piece of jewelry for its full value, for loss away from home, and for mysterious disappearance, it must be scheduled under Section 5.
+
+[3] §7.2 Theft From a Vehicle  (Section 7 — Theft, Loss and Damage Conditions; score 5.0)
+Theft of property from an unattended motor vehicle, trailer or watercraft is covered only if all of its doors, windows and compartments were locked and there are visible marks of forced entry. Theft from a vehicle remains subject to the special limits in Section 4, including the $1,500 limit for jewelry and watches.
+
+==============================================================================
+call_tool InsuranceQA(question='How much will I get paid if my watch is stolen?')
+
+Answer:
+No LLM answer is available, so these are the contract clauses most relevant to the question, quoted verbatim. Read them to work out the answer.
+
+[§9.7] Illustration of How a Watch Theft Is Paid
+This illustration is part of the policy and is given to explain clauses 4.3, 5.3, 6.3 and 9.2. It uses the facts of your policy.
+
+1. Scheduled watch (Item 1). Your scheduled wristwatch is stolen from a hotel room while you are travelling and you report it to the police within 72 hours. We pay the agreed value of $6,500. No deductible applies and no depreciation is taken. The $1,500 special limit does not apply.
+2. Unscheduled watch, not yet replaced. An unscheduled watch you bought new four years ago is stolen in a burglary of your apartment. A new watch of like kind and quality costs $2,600 today. Depreciation is 4 years at 5% = 20%, so the actual cash value is $2,080. Subtracting the $500 deductible leaves $1,580. The special limit for theft of watches is $1,500, so we pay $1,500.
+3. Unscheduled watch, lower value. An unscheduled watch with a replacement cost of $900 is stolen in the same way. After you buy a replacement and send the receipt, we pay $900 minus the $500 deductible, which is $400.
+4. Unscheduled watch, lost. If an unscheduled watch is lost or disappears mysteriously, nothing is paid, because mysterious disappearance is covered only for scheduled items (clause 7.4).
+
+[§4.3] Jewelry, Watches and Furs
+$1,500 in total for loss by theft of jewelry, watches, furs, precious and semi-precious stones. This limit applies to all unscheduled jewelry, watches and furs stolen in one occurrence combined. For loss to these items by any other covered peril, such as fire, the full Coverage A limit applies.
+
+Unscheduled jewelry and watches are not covered for mysterious disappearance or for being lost or dropped. To insure a watch or piece of jewelry for its full value, for loss away from home, and for mysterious disappearance, it must be scheduled under Section 5.
+
+[§7.2] Theft From a Vehicle
+Theft of property from an unattended motor vehicle, trailer or watercraft is covered only if all of its doors, windows and compartments were locked and there are visible marks of forced entry. Theft from a vehicle remains subject to the special limits in Section 4, including the $1,500 limit for jewelry and watches.
+
+Citations:
+- §9.7 Illustration of How a Watch Theft Is Paid (Section 9 — Valuation and Loss Settlement; score 7.682)
+- §4.3 Jewelry, Watches and Furs (Section 4 — Special Limits of Liability; score 5.92)
+- §7.2 Theft From a Vehicle (Section 7 — Theft, Loss and Damage Conditions; score 5.0)
+
+Mode: extractive
+[0.0s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='What is my deductible for a theft claim?')
+
+Answer:
+No LLM answer is available, so these are the contract clauses most relevant to the question, quoted verbatim. Read them to work out the answer.
+
+[§6.2] One Deductible per Occurrence
+Only one deductible applies to each occurrence, even if several items or categories of property are damaged or stolen. If two separate occurrences happen, for example two unrelated burglaries on different days, a separate deductible applies to each.
+
+[§1.4] Deductibles
+| Deductible | Amount |
+|---|---|
+| Coverage A — all perils, including theft | $500 per occurrence |
+| Scheduled Personal Property (items listed in 1.5) | $0 (no deductible) |
+| Coverages B, C and D | $0 (no deductible) |
+
+How the deductible is applied is explained in Section 6.
+
+[§7.5] Police Report Requirement
+For any theft or attempted theft, you must report the loss to the police, or to the local authority where the theft happened if it happened outside the United States, within 72 hours after you discover it. You must give us the police report number. We will not pay a theft claim if the theft was not reported to the police, unless you show that you could not reasonably have made the report.
+
+Citations:
+- §6.2 One Deductible per Occurrence (Section 6 — Deductibles; score 5.728)
+- §1.4 Deductibles (Section 1 — Declarations; score 5.612)
+- §7.5 Police Report Requirement (Section 7 — Theft, Loss and Damage Conditions; score 4.937)
+
+Mode: extractive
+[0.0s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='Is my engagement ring covered if I lose it?')
+
+Answer:
+No LLM answer is available, so these are the contract clauses most relevant to the question, quoted verbatim. Read them to work out the answer.
+
+[§7.4] Mysterious Disappearance and Lost Property
+Property that is lost, misplaced, left behind or that disappears mysteriously is not covered, unless it is a scheduled item covered under Section 5. If you cannot tell us when, where and how a piece of unscheduled jewelry or a watch went missing, we will treat it as mysterious disappearance and not as theft.
+
+[§1.6] Premium Summary
+| Item | Annual premium |
+|---|---|
+| Coverages A, B, C and D with the $500 deductible | $264.00 |
+| Scheduled Item 1, wristwatch ($6,500 at $1.40 per $100) | $91.00 |
+| Scheduled Item 2, engagement ring ($4,200 at $1.40 per $100) | $58.80 |
+| Policy fee | $15.00 |
+| Total annual premium | $428.80 |
+
+Payment plan chosen: four quarterly installments. See Section 13.
+
+[§1.5] Scheduled Personal Property
+The following items are individually scheduled under Endorsement HM-SP 12 (Section 5). Each is insured for the agreed value shown, which was set from an appraisal you gave us.
+
+| Item | Description | Appraisal | Agreed value |
+|---|---|---|---|
+| 1 | Men's Swiss automatic chronograph wristwatch, stainless steel case and bracelet, serial no. 7K41-22983 | Bayview Jewelers, March 3, 2025 | $6,500 |
+| 2 | Platinum engagement ring with one 1.1-carat round diamond | Bayview Jewelers, March 3, 2025 | $4,200 |
+
+Total scheduled value: $10,700.
+
+Citations:
+- §7.4 Mysterious Disappearance and Lost Property (Section 7 — Theft, Loss and Damage Conditions; score 6.295)
+- §1.6 Premium Summary (Section 1 — Declarations; score 5.779)
+- §1.5 Scheduled Personal Property (Section 1 — Declarations; score 4.977)
+
+Mode: extractive
+[0.0s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='How long do I have to report a theft to the police?')
+
+Answer:
+No LLM answer is available, so these are the contract clauses most relevant to the question, quoted verbatim. Read them to work out the answer.
+
+[§7.5] Police Report Requirement
+For any theft or attempted theft, you must report the loss to the police, or to the local authority where the theft happened if it happened outside the United States, within 72 hours after you discover it. You must give us the police report number. We will not pay a theft claim if the theft was not reported to the police, unless you show that you could not reasonably have made the report.
+
+[§9.7] Illustration of How a Watch Theft Is Paid
+This illustration is part of the policy and is given to explain clauses 4.3, 5.3, 6.3 and 9.2. It uses the facts of your policy.
+
+1. Scheduled watch (Item 1). Your scheduled wristwatch is stolen from a hotel room while you are travelling and you report it to the police within 72 hours. We pay the agreed value of $6,500. No deductible applies and no depreciation is taken. The $1,500 special limit does not apply.
+2. Unscheduled watch, not yet replaced. An unscheduled watch you bought new four years ago is stolen in a burglary of your apartment. A new watch of like kind and quality costs $2,600 today. Depreciation is 4 years at 5% = 20%, so the actual cash value is $2,080. Subtracting the $500 deductible leaves $1,580. The special limit for theft of watches is $1,500, so we pay $1,500.
+3. Unscheduled watch, lower value. An unscheduled watch with a replacement cost of $900 is stolen in the same way. After you buy a replacement and send the receipt, we pay $900 minus the $500 deductible, which is $400.
+4. Unscheduled watch, lost. If an unscheduled watch is lost or disappears mysteriously, nothing is paid, because mysterious disappearance is covered only for scheduled items (clause 7.4).
+
+[§10.2] Your Duties After Loss
+After a loss you must:
+
+1. Notify the police within 72 hours in case of theft (clause 7.5), and notify the card issuer in case of loss of a credit or debit card.
+2. Protect the property from further damage and keep records of what you spend to do so.
+3. Prepare an inventory of the damaged or stolen property showing the quantity, description, date of purchase, purchase price, and estimated replacement cost of each item, with bills, receipts, photographs or appraisals if you have them.
+4. Show us the damaged property as often as we reasonably require.
+5. Give us records and documents we request and let us make copies.
+
+Citations:
+- §7.5 Police Report Requirement (Section 7 — Theft, Loss and Damage Conditions; score 14.974)
+- §9.7 Illustration of How a Watch Theft Is Paid (Section 9 — Valuation and Loss Settlement; score 4.822)
+- §10.2 Your Duties After Loss (Section 10 — Claims Procedure; score 3.793)
+
+Mode: extractive
+[0.0s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='My laptop was stolen from my locked car. Is it covered?')
+
+Answer:
+No LLM answer is available, so these are the contract clauses most relevant to the question, quoted verbatim. Read them to work out the answer.
+
+[§7.2] Theft From a Vehicle
+Theft of property from an unattended motor vehicle, trailer or watercraft is covered only if all of its doors, windows and compartments were locked and there are visible marks of forced entry. Theft from a vehicle remains subject to the special limits in Section 4, including the $1,500 limit for jewelry and watches.
+
+[§8.5] Theft by an Insured or Entrusted Person
+Theft committed by an insured, or by a person to whom you voluntarily gave the property, such as a person you lent it to, a buyer who paid with a bad check, or a repairer while the property is in their care. Theft by a roommate who is not an insured is covered only if the property was kept in a locked room or locked container.
+
+[§7.3] Theft From Shared Areas and Storage
+Theft from a laundry room, lobby, bicycle room or other shared area of the building is covered. Theft from a storage unit away from the residence premises is covered only if the unit was locked and there are visible marks of forced entry.
+
+Citations:
+- §7.2 Theft From a Vehicle (Section 7 — Theft, Loss and Damage Conditions; score 11.544)
+- §8.5 Theft by an Insured or Entrusted Person (Section 8 — Exclusions; score 8.02)
+- §7.3 Theft From Shared Areas and Storage (Section 7 — Theft, Loss and Damage Conditions; score 7.41)
+
+Mode: extractive
+[0.0s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question='Does the policy cover flood damage?')
+
+Answer:
+No LLM answer is available, so these are the contract clauses most relevant to the question, quoted verbatim. Read them to work out the answer.
+
+[§8.1] Flood and Surface Water
+Flood, surface water, waves, tidal water, storm surge, or overflow of a body of water, whether driven by wind or not, and water that backs up through sewers or drains or seeps through foundations, walls or floors.
+
+[§7.6] Accidental Damage
+Accidental breakage of unscheduled property, such as dropping a phone or a watch, is not covered unless it is caused by a peril listed in clause 3.3. Accidental breakage of a scheduled item is covered under Section 5.
+
+[§12.2] Damage to Property of Others
+We will pay up to $1,000 per occurrence for property damage to property of others caused by an insured, even if the insured is not legally liable. This does not cover property owned by an insured or by a tenant of an insured.
+
+Citations:
+- §8.1 Flood and Surface Water (Section 8 — Exclusions; score 7.196)
+- §7.6 Accidental Damage (Section 7 — Theft, Loss and Damage Conditions; score 4.863)
+- §12.2 Damage to Property of Others (Section 12 — Coverages C and D: Liability and Medical Payments; score 4.82)
+
+Mode: extractive
+[0.0s, isError=False]
+
+==============================================================================
+call_tool InsuranceQA(question="Will you pay my dog's vet bills?")
+
+Answer:
+No LLM answer is available, so these are the contract clauses most relevant to the question, quoted verbatim. Read them to work out the answer.
+
+[§11.1] Additional Living Expense
+If a covered loss makes the residence premises unfit to live in, we pay any necessary increase in living expenses you incur so that your household can maintain its normal standard of living, such as hotel bills and extra meal costs, for the shortest time required to repair the premises or for your household to settle elsewhere.
+
+[§10.2] Your Duties After Loss
+After a loss you must:
+
+1. Notify the police within 72 hours in case of theft (clause 7.5), and notify the card issuer in case of loss of a credit or debit card.
+2. Protect the property from further damage and keep records of what you spend to do so.
+3. Prepare an inventory of the damaged or stolen property showing the quantity, description, date of purchase, purchase price, and estimated replacement cost of each item, with bills, receipts, photographs or appraisals if you have them.
+4. Show us the damaged property as often as we reasonably require.
+5. Give us records and documents we request and let us make copies.
+
+[§13.2] Installment Payments
+You have chosen to pay in four quarterly installments of $107.20 each, due on January 1, April 1, July 1 and October 1, 2026. A service charge of $2.00 is added to each installment, so each payment is $109.20. There is no service charge if you pay the full premium at the start of the policy period.
+
+Citations:
+- §11.1 Additional Living Expense (Section 11 — Coverage B: Loss of Use; score 4.646)
+- §10.2 Your Duties After Loss (Section 10 — Claims Procedure; score 2.488)
+- §13.2 Installment Payments (Section 13 — Premium, Payment and Cancellation; score 2.15)
+
+Mode: extractive
+[0.0s, isError=False]
