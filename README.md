@@ -41,7 +41,7 @@ The LLM is optional. `.env` takes `LLM_API_KEY`, `LLM_BASE_URL` and `LLM_MODEL`;
 ### Claude Desktop
 
 1. Open Claude Desktop's config file. On macOS it is `~/Library/Application Support/Claude/claude_desktop_config.json`; on Windows it is `%APPDATA%\Claude\claude_desktop_config.json`. Claude Desktop → Settings → Developer → Edit Config opens it.
-2. Copy the `insurance` entry from [`claude_desktop_config.example.json`](claude_desktop_config.example.json) into its `mcpServers` object, and replace both `/ABSOLUTE/PATH/TO/hw-mcp` with the real absolute path of this folder. `command` must be the venv's Python so the `mcp` package is found.
+2. Copy the `insurance` entry from [`claude_desktop_config.example.json`](claude_desktop_config.example.json) into its `mcpServers` object, and replace both `/ABSOLUTE/PATH/TO/hw2-1` with the real absolute path of this folder. `command` must be the venv's Python so the `mcp` package is found.
    ```json
    {
      "mcpServers": {

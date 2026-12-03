@@ -1,4 +1,4 @@
-# HW2-1: Insurance Contract QA Agent with an MCP Server
+{
   "mcpServers": {
     "insurance": {
       "command": "/ABSOLUTE/PATH/TO/hw2-1/.venv/bin/python",
